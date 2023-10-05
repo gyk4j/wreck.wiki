@@ -58,3 +58,5 @@ not address. It is designed to:
   metadata extraction using tables and bar/pie charts
 * Backup, verify and restore time stamps before and after modification for 
   safety
+
+[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/explorer-before-after.png|alt=Before and after correction]]
