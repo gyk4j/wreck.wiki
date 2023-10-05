@@ -59,4 +59,4 @@ not address. It is designed to:
 * Backup, verify and restore time stamps before and after modification for 
   safety
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/explorer-before-after.png|alt=Before and after correction]]
+[[assets/images/explorer-before-after.png|alt=Before and after correction]]
