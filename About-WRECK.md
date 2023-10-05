@@ -20,5 +20,5 @@ photos, MP4 videos, MP3 audio) using a few libraries to maximize success in
 metadata extraction, work out the appropriate timestamps, correct them in the
 file system, and finally leaving the files ready for archival and preservation.
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-fixed.png|alt=Timestamps Fixed]]
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-running.png|alt=WRECK Running]]
+[[assets/images/settings-fixed.png|alt=Timestamps Fixed]]
+[[assets/images/settings-running.png|alt=WRECK Running]]
