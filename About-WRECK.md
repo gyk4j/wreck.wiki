@@ -1,5 +1,3 @@
-# About WRECK
-
 WRECK is a Java desktop utility tool to *restore the file system timestamp* 
 *attributes of files using the recorded metadata* if possible and rules / 
 heuristics as a backup method on a *best-effort basis*. (See 
