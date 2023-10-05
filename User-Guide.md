@@ -80,13 +80,13 @@ attempt results in too many inaccurate timestamps for our liking.
 WRECK can backup the file system's timestamps to a Comma-Separated Value (CSV)
 text file `META_INF.CSV` in the folder being corrected.
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-backup.png|alt=Create Backup]]
+[[assets/images/settings-backup.png|alt=Create Backup]]
 
 * Click **Backup**.
 * Find `META_INF.CSV` file in folder. You can review it in Notepad, Microsoft
   Excel, LibreOffice Calc or any software supporting the CSV format.
   
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-backup-csv.png|alt=Example CSV]]
+[[assets/images/settings-backup-csv.png|alt=Example CSV]]
 
 > **NOTE**<br/>
 > The file name and location of the CSV file is fixed by convention for 
@@ -113,7 +113,7 @@ To restore the timestamps from a prior backup:
 
 * Click **Restore**
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-restore.png|alt=Restore Backup]]
+[[assets/images/settings-restore.png|alt=Restore Backup]]
 
 ## Verify backup
 
@@ -125,7 +125,7 @@ To verify a backup:
 * Click **Verify**
 * Review the bar chart for any error
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-verify.png|alt=Verify Backup]]
+[[assets/images/settings-verify.png|alt=Verify Backup]]
 
 ## Analyze timestamps
 
@@ -143,7 +143,7 @@ In Settings tab,
   This can be used to check on whether the metadata, inference rules and 
   heuristics are providing valid and fairly accurate timestamps.
   
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-analyze.png|alt=Analyze]]
+[[assets/images/settings-analyze.png|alt=Analyze]]
 
 > **Note**
 > The bar chart uses colors for each attribute.
@@ -176,7 +176,7 @@ changes are made.
 * Open Explorer and review the new file attribute timestamps for any 
   discrepancies.
   
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/settings-apply.png|alt=Apply]]
+[[assets/images/settings-apply.png|alt=Apply]]
   
 > **NOTE**
 > The only difference between **OK** and **Apply** is whether the dialog window 
@@ -187,7 +187,7 @@ changes are made.
 
 The **Files** tab contains a list of corrections to applied or to be applied.
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/files.png|alt=Files tab]]
+[[assets/images/files.png|alt=Files tab]]
 
 The correction is formatted in the `YY-MM-DD` format and color-coded to reflect
 the direction of time change; a correction that shift the time backward is 
@@ -228,7 +228,7 @@ file types/extensions) and 3 types of views (table, bar, pie).
 
 User can toggle the statistics and the view. Some examples are shown below.
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/statistics-all.png|alt=Statistics]]
+[[assets/images/statistics-all.png|alt=Statistics]]
 
 ## About
 
@@ -236,4 +236,4 @@ To view information on and credits to the software and icons used in WRECK:
 
 * Click **About** tab.
 
-[[https://github.com/gyk4j/wreck/blob/main/docs/assets/images/about.png|alt=About tab]]
+[[assets/images/about.png|alt=About tab]]
