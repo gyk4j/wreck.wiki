@@ -3,7 +3,7 @@ This is for software developers who would like to review or customize WRECK.
 # Downloading the Source Codes
 
 ```
-git clone https://github.com/gyk4j/wreck
+git clone https://github.com/gyk4j/wreck.git
 ```
 
 Import the Maven project into your preferred IDE (e.g. 
